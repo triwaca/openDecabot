@@ -9,24 +9,29 @@ The easiest 3D printed robot you can assemble and program using ESP32 C3 Super M
 ## Hardware
 ### ESP32 C3 microcontroler
 ![esp32c3](images/esp32c3.jpg)
+
 openDecabot® now uses the ESP32C3 controler, a powerful and small microcontroler. Coupling with it's expansion shield, users can build a robot without soldering or complex assembling componets. 
 
 By using the Espressif ESP32 platform, the openDecabot® is nativelly equiped with Wi-Fi and Bluetooth capabilities, allowing great IoT experiences, such as remote control and telemetry. 
 
 ### OLED 0.96' Display
 ![OLED Display](images/oled.jpg)
+
 OLED Displays are the most popular and capable option for output information for beginers. The 0.96' display can be found easily and has great graphic capacities, besides beein beautiful. Arduino users could face some difficulties on choosing libraries, but in the microPython environment this is easily solvable. 
 
 ### Servo Motors
-![Servo motors](images/servo.jpg)
+![Servo motors](images/componentsWemos_servo.JPG)
+
 The open Decabot® robot uses two 360 servo motors to drive its wheels. It's the simplest solution for small robots, since the servo motors didin't require H bridge circuits (they already have those inside!) and can be connected directly to the ESP8266 pins. 
 
 ### 3D printed body
 ![3D printed batch](images/3dprinted_openDecabotMini.jpg)
+
 You can assemble your Open Decabot® using 3D printed parts. The basic chassis uses only 8 3D printed pieces, and can be assembled using a few screws. The 3D files can be found on **3dPrint** folder. 
 
 ### Easy 18650 battery for power
-![18650 battery](images/18650bat.jpg)
+![18650 battery](images/18650.jpg)
+
 By using the expansion shield, it's possible to use a 18650 battery easily, since the expansion has a charging circuit embeded. By choosing a 18650 battery with the compatible connector JST-PH 2.0 (chech voltage before connection), you can have a robot with USB charging capabilites easily.
 
 Also is possible to use a 4 x AA battery support, who can supply up to 6V directly to ESP board. This option simplifies the hardware, since the ESP32 board can hold the maxminum 6 volts, lowering the tension to 3 volts. 
