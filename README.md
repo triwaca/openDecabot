@@ -61,9 +61,12 @@ There is a hatch at the upper part of the robot who can be used to access the US
 
 ## MicroPython
 ![microPyhton logo](images/MicroPython.png)
+
 We evolute the openDecabot project by choosing to use micrpPython as a programming platform. There are several benefits to beginners and professionals by using python instead C language and Arduino, such as store several codes and libs without deletion, fast upload, and easy reading on python. 
 
-## Arduino Codes
+Follow instructions on [microPython](/microPython) .
+
+## Optional Arduino Codes
 For legacy reasons we are keeping the Arduino sketches here, so you can use it in your ESP32C3 or in the old project controller, ESP8266. The Arduino sketches can be found on **/ArduinoSketch** folder. You can simply copy this folder inside your Arduino folder on your computer, and open the `.ino` files. 
 
 Remember that the old Decabot platform is based on `ESP8266` chip, in Wemos D1 Mini form factor. Your Arduino IDE must be proper set to manage ESP8266 family. To se if it is ready, go to `Tools` menu, then `Boards`, and look for `ESP8266 boards`. You must find `Wemos D1 Mini` there. If not, google for _installing ESP8266 on Arduino IDE_.
