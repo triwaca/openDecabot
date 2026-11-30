@@ -30,7 +30,7 @@ The open Decabot® robot uses two 360 servo motors to drive its wheels. It's the
 You can assemble your Open Decabot® using 3D printed parts. The basic chassis uses only 8 3D printed pieces, and can be assembled using a few screws. The 3D files can be found on **3dPrint** folder. 
 
 ### Easy 18650 battery for power
-![18650 battery](images/18650.jpg)
+![18650 battery](images/18650.png)
 
 By using the expansion shield, it's possible to use a 18650 battery easily, since the expansion has a charging circuit embeded. By choosing a 18650 battery with the compatible connector JST-PH 2.0 (chech voltage before connection), you can have a robot with USB charging capabilites easily.
 
