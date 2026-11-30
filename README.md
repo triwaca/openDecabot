@@ -51,7 +51,7 @@ There is a hatch at the upper part of the robot who can be used to access the US
 - 2 x rubber o-ring for wheels, size 2" or 50mm (ref: DN50)
 
 ## MicroPython
-![microPyhton logo](images\MicroPython.png)
+![microPyhton logo](images/MicroPython.png)
 We evolute the openDecabot project by choosing to use micrpPython as a programming platform. There are several benefits to beginners and professionals by using python instead C language and Arduino, such as store several codes and libs without deletion, fast upload, and easy reading on python. 
 
 ## Arduino Codes
