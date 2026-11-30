@@ -10,9 +10,18 @@ The easiest 3D printed robot you can assemble and program using ESP32 C3 Super M
 ### ESP32 C3 microcontroler
 ![esp32c3](images/esp32c3.jpg)
 
-openDecabot® now uses the ESP32C3 controler, a powerful and small microcontroler. Coupling with it's expansion shield, users can build a robot without soldering or complex assembling componets. 
+openDecabot® now uses the ESP32C3 controler, a powerful and small microcontroler. Coupling with it's expansion shield, users can build a robot without soldering or complex assembling componets.
 
-By using the Espressif ESP32 platform, the openDecabot® is nativelly equiped with Wi-Fi and Bluetooth capabilities, allowing great IoT experiences, such as remote control and telemetry. 
+By using the Espressif ESP32 platform, the openDecabot® is nativelly equiped with Wi-Fi and Bluetooth capabilities, allowing great IoT experiences, such as remote control and telemetry.
+
+#### Assembling
+![connection](images/connectionEsp32C3.png)
+
+ - Buzzer on GPIO 3
+ - Servo on GPIO 6
+ - Servo on GPIO 7
+ - OLED SDA on GPIO 8
+ - OLED SCL on GPIO 9
 
 ### OLED 0.96' Display
 ![OLED Display](images/oled.jpg)
