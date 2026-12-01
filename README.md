@@ -34,7 +34,7 @@ OLED Displays are the most popular and capable option for output information for
 The open Decabot® robot uses two 360 servo motors to drive its wheels. It's the simplest solution for small robots, since the servo motors didin't require H bridge circuits (they already have those inside!) and can be connected directly to the ESP8266 pins. 
 
 ### 3D printed body
-![3D printed batch](images/3dprinted_openDecabotMini.jpg)
+![3D printed batch](images/openDecabotExploded.png)
 
 You can assemble your Open Decabot® using 3D printed parts. The basic chassis uses only 8 3D printed pieces, and can be assembled using a few screws. The 3D files can be found on **3dPrint** folder. 
 
