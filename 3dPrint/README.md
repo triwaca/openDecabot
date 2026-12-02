@@ -1,6 +1,6 @@
 # 3D Files to print
 
-Here you can find all files to print your openDecabot. But you must be careful because some parts could have different setups to print. Time is estimated on Ender 3 3D printer with 0.20mm layers and 0.4 nozzle.
+Here you can find all files to print your openDecabot. But you must be careful because some parts could have different setups to print. Time is estimated on Ender 3 3D printer with 0.20mm layers, 15% infill density, and 0.4 nozzle. Pay attention that some parts must not have supports, to not clog the hinges. 
 |File|Support|Time*|Weight|Image|
 |---|:---:|:---:|---:|:---:|
 |[bottom_OpenDecabotMINIV1.stl](3dPrint/bottom_OpenDecabotMINIV1.stl)|❌|3 hours|24g|![bottom](/images/bottom3d.png)|
